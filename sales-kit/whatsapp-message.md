@@ -1,0 +1,1 @@
+Hi, I'm reaching out from MA7OR Digital Creative Studio in Qonce. We help small businesses with promotional posters, social media content, short video edits and simple websites. Our introductory prices start at R80. I'd like to show you a few examples and see whether we could help with your business marketing. May I send them through?
